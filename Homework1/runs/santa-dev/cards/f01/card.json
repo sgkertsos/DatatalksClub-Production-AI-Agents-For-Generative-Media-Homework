@@ -1,0 +1,14 @@
+{
+  "friend": {
+    "id": "f01",
+    "name": "George",
+    "wishlist": "A football",
+    "wish": "Dear George. I heard you wished for a football. Merry Christmas!",
+    "prompt": "A football."
+  },
+  "gifts": [
+    "A football"
+  ],
+  "wish": "Dear George. I heard you wished for a football. Merry Christmas!",
+  "image_prompt": "A football."
+}
