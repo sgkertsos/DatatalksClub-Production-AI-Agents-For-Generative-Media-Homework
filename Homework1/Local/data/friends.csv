@@ -1,3 +1,12 @@
-id,name,wishlist,wish,prompt
-"f01","George","A football","Dear George. I heard you wished for a football. Merry Christmas!","A football."
-"f02","Lauren","A mobile phone","Dear Lucas. I heard you wished for a mobile phone. Merry Christmas!","A mobile phone."
+id,name,character
+m01, George, Asterix
+m02, Lauren, Lucky Luke
+m03, John, Pikachu
+m04, Suzan, Dora The Explorer
+m05, David, Mickey Mouse
+m06, Harry, SpongeBob Squarepants
+m07, Leo, Popeye
+m08, Mary, Smurfette
+m09, Christine, Kevin the Minion
+m10, Lukas, Homer Simpson
+
