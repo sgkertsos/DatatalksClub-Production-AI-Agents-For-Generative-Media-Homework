@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": null,
+  "ready_wait_s": null,
+  "load_s": null,
+  "latency_s": [
+    1.016,
+    1.0127,
+    0.995,
+    1.0094,
+    1.0064,
+    0.9977,
+    1.0191,
+    1.0259,
+    1.0137,
+    0.9853
+  ],
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompt": "A christmas tree inside a cozy room like a living room. Make it cartoon style. On the right side of the tree stands the cartoon hero  Homer Simpson.",
+    "seed": 7,
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    }
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "H100"
+  },
+  "assets": [],
+  "status": "completed"
+}

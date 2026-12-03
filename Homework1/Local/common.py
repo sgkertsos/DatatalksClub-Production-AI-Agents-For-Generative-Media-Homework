@@ -1,6 +1,7 @@
 """Shared helpers for configuration, run directories, metrics, traces, and cost calculations."""
 from __future__ import annotations
 
+import shutil
 import hashlib
 import json
 import math
@@ -137,7 +138,9 @@ def output_dir(path):
         if path
         else Path("runs") / MODULE / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     )
-    p.mkdir(parents=True, exist_ok=False)
+    if p.exists():
+        shutil.rmtree(p)   
+        p.mkdir(parents=True, exist_ok=False)
     return p
 
 
