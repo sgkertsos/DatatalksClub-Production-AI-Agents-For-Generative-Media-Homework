@@ -7,7 +7,7 @@ import time
 import urllib.error
 from pathlib import Path
 
-import common
+import common as common
 from models import SANA
 from share_card import share_card
 
@@ -68,7 +68,7 @@ class ImageGenerator:
         """Load the Diffusers pipeline onto the local CUDA GPU once and return a ready ImageGenerator."""
         import torch
 
-        from common import load_pipeline
+        from Homework1.common import load_pipeline
 
         torch.cuda.reset_peak_memory_stats()
         torch.cuda.synchronize()
